@@ -39,5 +39,8 @@
 	"repository": {
 		"url": "https://github.com/JordanNewell/curt-busabase.git",
 		"type": "git"
+	},
+	"overrides": {
+		"vite": "8.3.7"
 	}
 }
